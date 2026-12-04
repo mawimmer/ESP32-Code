@@ -1,8 +1,7 @@
 # Rotary Encoder on ESP32 Hardware
 
+Hardware specifications and api used is in [documentation.md](https://github.com/mawimmer/ESP32-Code/blob/main/docs/documentation.md).
 
-This repository is for improving C++ knowledge, low-level coding of hardware components.</br>
-Documentation is provided in [documentation.md](https://github.com/mawimmer/ESP32-Code/blob/main/docs/documentation.md).
 ## Style Guide
 We are using the following style for all C/C++ files.
 
